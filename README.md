@@ -9,13 +9,14 @@ I design, simulate and test soft robotic grippers that handle delicate products 
 | Project | What it is | Links |
 |---|---|---|
 | **SensiFlex** | Self-sensing soft gripper: Fin Ray fingers printed in TPU, with conductive-TPU circuits that measure deformation during grasping | [Patent PT 119846](https://inpi.justica.gov.pt/LinkClick.aspx?fileticket=vFeYJ_rp-Js%3D&portalid=6) (granted 2026, co-inventor) · 3 first places in 2026 innovation competitions · [IEEE ICARM 2026](https://doi.org/10.1109/ICARM69740.2026.11774687) |
-| **TPU 60A material model** | Hyperelastic model of 3D-printed TPU 60A, calibrated in Ansys, with an error below 5 % between simulation and tests | [Materials 2025](https://doi.org/10.3390/ma18020240) |
+| **TPU 60A material model** | Hyperelastic model of 3D-printed TPU 60A, calibrated in Ansys, with an error below 5 % between simulation and tests | [Materials 2025](https://doi.org/10.3390/ma18020240) · [Code](https://github.com/LuanLang98/Codes_Samples_Tensile_Tests) |
 | **Fin Ray grippers for fruit** | Three finger geometries in TPU 60A and 95A, compared in simulation, on a testing machine and on a cobot | [ICINCO 2025](https://doi.org/10.5220/0013928800003982) · [IEEE ICARSC 2026](https://doi.org/10.1109/ICARSC70216.2026.11523234) |
 | **Vision-based quality control** | A Raspberry Pi 5 detects and grades tomatoes and drives a UR3e with Fin Ray fingers (co-author) | [Applied Sciences 2024](https://doi.org/10.3390/app14219727) |
 
 ## Code in this profile
 
 - [Plotting-Test-Specimen-Graphs](https://github.com/LuanLang98/Plotting-Test-Specimen-Graphs): Python scripts (pandas, NumPy, Matplotlib, Tkinter) that process and plot tensile-test data from specimens and compare practical tests of different grippers.
+- [Codes_Samples_Tensile_Tests](https://github.com/LuanLang98/Codes_Samples_Tensile_Tests): Python scripts from my MSc dissertation for tensile tests on 3D-printed TPU specimens: test curves, constitutive-model comparison (R²) and force with electrical resistance for conductive TPU.
 
 ## Tools
 
@@ -48,13 +49,14 @@ Projeto, simulo e testo garras robóticas flexíveis que manuseiam produtos deli
 | Projeto | O que é | Ligações |
 |---|---|---|
 | **SensiFlex** | Garra macia autossensorizada: dedos Fin Ray impressos em TPU, com circuitos de TPU condutivo que medem a deformação durante a preensão | [Patente PT 119846](https://inpi.justica.gov.pt/LinkClick.aspx?fileticket=vFeYJ_rp-Js%3D&portalid=6) (concedida em 2026, coinventor) · 3 primeiros lugares em concursos de inovação em 2026 · [IEEE ICARM 2026](https://doi.org/10.1109/ICARM69740.2026.11774687) |
-| **Modelo do TPU 60A** | Modelo hiperelástico do TPU 60A impresso, calibrado no Ansys, com erro inferior a 5 % entre simulação e ensaio | [Materials 2025](https://doi.org/10.3390/ma18020240) |
+| **Modelo do TPU 60A** | Modelo hiperelástico do TPU 60A impresso, calibrado no Ansys, com erro inferior a 5 % entre simulação e ensaio | [Materials 2025](https://doi.org/10.3390/ma18020240) · [Código](https://github.com/LuanLang98/Codes_Samples_Tensile_Tests) |
 | **Garras Fin Ray para fruta** | Três geometrias de dedo em TPU 60A e 95A, comparadas em simulação, numa máquina de ensaios e num cobot | [ICINCO 2025](https://doi.org/10.5220/0013928800003982) · [IEEE ICARSC 2026](https://doi.org/10.1109/ICARSC70216.2026.11523234) |
 | **Controlo de qualidade por visão** | Um Raspberry Pi 5 deteta e classifica tomates e comanda um UR3e com dedos Fin Ray (coautor) | [Applied Sciences 2024](https://doi.org/10.3390/app14219727) |
 
 ### Código neste perfil
 
 - [Plotting-Test-Specimen-Graphs](https://github.com/LuanLang98/Plotting-Test-Specimen-Graphs): scripts em Python (pandas, NumPy, Matplotlib, Tkinter) que tratam e representam os dados de ensaios de tração de provetes e comparam ensaios práticos de garras diferentes.
+- [Codes_Samples_Tensile_Tests](https://github.com/LuanLang98/Codes_Samples_Tensile_Tests): scripts em Python da dissertação de mestrado para ensaios de tração de provetes de TPU impressos em 3D: curvas dos ensaios, comparação de modelos constitutivos (R²) e força com resistência elétrica no TPU condutivo.
 
 ### Ferramentas
 
